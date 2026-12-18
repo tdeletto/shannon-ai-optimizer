@@ -1,0 +1,1 @@
+{"text": "Yes. `sorted()` and `list.sort()` are guaranteed stable by the language docs, so equal elements keep their original relative order. This holds with `key=` and with `reverse=True` (reverse preserves the original order of equal elements too).", "output_tokens": 81}

@@ -1,0 +1,1 @@
+{"text": "Postgres. Invoicing needs ACID transactions, relational integrity (invoices, line items, payments, tenants), and exact numeric types. Multi-tenancy is also well supported through row-level security. Pick MongoDB only if your data is truly schemaless and document-shaped, which invoicing isn't.", "output_tokens": 103}

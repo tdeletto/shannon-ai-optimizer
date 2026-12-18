@@ -1,5 +1,10 @@
 # Changelog
 
+## v9.0 addendum — December re-review against Anthropic's current prompting guide
+
+No contract text changed. Two changes suggested by the guide were blind-tested against v9.0 with pre-registered rules (`RESULTS-sweep-2026-12.md`, `eval/sweep-2026-12/`). Removing the closing self-check tied on quality but did not reduce output tokens. Stripping the contract's markdown won on dev (+0.28) but lost on held-out (−0.15) and did not reduce format markers. Neither was adopted. Both texts are kept in `variants/v9.1-cand-*.md`.
+
+
 ## v9.0 addendum — October re-test with real system prompts
 
 No contract text changed. The September evidence for v9.0 came from a role-play setup; this re-test delivered each contract as a real system prompt, one conversation per call, with a plan and decision rules committed before generation. Full record in `RESULTS-sweep-2026-10.md`; data and runner in `eval/sweep-2026-10/`.

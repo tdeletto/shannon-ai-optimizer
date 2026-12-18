@@ -1,0 +1,1 @@
+{"text": "Postgres.\n\nInvoicing needs multi-row ACID transactions and relational integrity (invoices, line items, payments, ledger entries), and Postgres adds row-level security for tenant isolation. Reconsider only if your core data is truly schemaless documents with little cross-entity consistency, which invoicing isn't.", "output_tokens": 106}

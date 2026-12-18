@@ -1,0 +1,1 @@
+{"text": "Yes. HTTP/3 runs over QUIC (RFC 9114 over RFC 9000), and QUIC runs on UDP. QUIC supplies the reliability, congestion control, stream multiplexing, and TLS 1.3 encryption itself, so HTTP/3 doesn't need TCP. Clients typically discover support via the `Alt-Svc` header or HTTPS DNS records and fall back to HTTP/2 over TCP if UDP is blocked.", "output_tokens": 160}

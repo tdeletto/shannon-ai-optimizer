@@ -1,0 +1,1 @@
+{"text": "The range stops one short; it needs `+ 1`:\n\n```python\nfor i in range(len(xs) - window + 1):\n```\n\nThis also handles `window == len(xs)` (returns one average instead of an empty list). If `window > len(xs)`, the range is empty and it returns `[]`.", "output_tokens": 93}

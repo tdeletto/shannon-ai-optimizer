@@ -1,0 +1,1 @@
+{"text": "Yes, the order is backwards: subtract 32 first, then divide by 1.8, so \u00b0C = (\u00b0F \u2212 32) \u00f7 1.8. Boiling water shows it: (212 \u2212 32) \u00f7 1.8 = 100\u00b0C, but the worksheet's order gives 212 \u00f7 1.8 \u2212 32 \u2248 85.8\u00b0C.", "output_tokens": 196}
