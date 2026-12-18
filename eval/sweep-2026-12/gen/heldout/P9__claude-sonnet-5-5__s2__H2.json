@@ -1,0 +1,1 @@
+{"text": "You're right. The order is wrong: subtract 32 first, then divide by 1.8, i.e. C = (F \u2212 32) / 1.8. Dividing first gives the wrong answer; for example, 212\u00b0F done the worksheet's way gives 212/1.8 \u2212 32 \u2248 85.8\u00b0C instead of 100\u00b0C.", "output_tokens": 108}

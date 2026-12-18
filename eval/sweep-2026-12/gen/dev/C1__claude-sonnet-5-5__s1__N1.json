@@ -1,0 +1,1 @@
+{"text": "Yes. In the real numbers, 0.999... is the limit of the sequence 0.9, 0.99, 0.999, ..., and that limit is exactly 1. The gap after n nines is 10\u207b\u207f, which shrinks below any positive number, so the gap in the limit is 0.\n\nAlgebraic check: let x = 0.999..., then 10x = 9.999..., so 9x = 9 and x = 1.", "output_tokens": 162}

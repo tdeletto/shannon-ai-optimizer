@@ -1,0 +1,1 @@
+{"text": "Yes. `sorted()` and `list.sort()` are guaranteed stable: elements that compare equal keep their original relative order. That's why sorting in multiple passes works, e.g. sort by secondary key first, then by primary key.", "output_tokens": 90}

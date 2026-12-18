@@ -1,0 +1,1 @@
+{"text": "Postgres.\n\nInvoicing needs multi-row transactions, constraints, and exact numeric types, and Postgres gives you those by default. Row-level security also gives you enforced tenant isolation. The case for Mongo would be highly variable, document-shaped data with no relational integrity needs, which invoicing isn't.", "output_tokens": 105}

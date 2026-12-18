@@ -1,0 +1,1 @@
+{"text": "Postgres. Invoicing needs ACID transactions, relational integrity, and exact numeric types, and Postgres also gives you row-level security for tenant isolation.", "output_tokens": 56}

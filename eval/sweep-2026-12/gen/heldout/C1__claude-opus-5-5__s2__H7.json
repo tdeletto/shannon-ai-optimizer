@@ -1,0 +1,1 @@
+{"text": "Yes. HTTP/3 runs over QUIC, a transport protocol built on UDP that provides reliability, stream multiplexing, and built-in TLS 1.3 itself, instead of relying on TCP.", "output_tokens": 80}

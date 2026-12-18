@@ -1,0 +1,1 @@
+{"text": "Postgres.\n\nInvoicing needs ACID transactions, constraints, and relational integrity (invoices, line items, payments, ledger-style consistency), and Postgres adds row-level security for tenant isolation. The case for Mongo would be highly variable, document-shaped data with no cross-document transactional needs, which invoicing isn't.", "output_tokens": 112}
